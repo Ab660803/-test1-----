@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Elite Fitness 品牌官網時間軸</title>
+
+<link rel="stylesheet" href="css/bootstrap.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0f0f0f;
+    color:#ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* 頁首 */
+.banner{
+    padding:80px 20px;
+    text-align:center;
+    background:#111111;
+}
+
+.banner h1{
+    font-size:48px;
+    color:#d4af37;
+    margin-bottom:15px;
+    font-weight:bold;
+}
+
+.banner p{
+    max-width:700px;
+    margin:auto;
+    color:#dddddd;
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* 時間軸區塊 */
+.timeline{
+    position:relative;
+    padding:80px 0;
+}
+
+/* 中間線 */
+.timeline::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:50%;
+    transform:translateX(-50%);
+    width:3px;
+    height:100%;
+    background:#d4af37;
+}
+
+/* 每筆資料 */
+.timeline-item{
+    position:relative;
+    margin-bottom:60px;
+}
+
+/* 圓點 */
+.timeline-item::before{
+    content:"";
+    position:absolute;
+    top:40px;
+    left:50%;
+    transform:translateX(-50%);
+    width:18px;
+    height:18px;
+    border-radius:50%;
+    background:#d4af37;
+    z-index:2;
+}
+
+/* 卡片 */
+.content-box{
+    background:#1b1b1b;
+    padding:35px;
+    min-height:260px;
+    position:relative;
+    transition:0.4s;
+}
+
+.content-box:hover{
+    background:#242424;
+}
+
+.content-box h3{
+    color:#d4af37;
+    margin-bottom:15px;
+    font-size:28px;
+}
+
+.content-box p{
+    color:#dddddd;
+    line-height:1.8;
+    font-size:16px;
+}
+
+/* 圖片 */
+.photo-box{
+    min-height:260px;
+    background-size:cover;
+    background-position:center;
+}
+
+/* 手機版 */
+@media(max-width:768px){
+
+.timeline{
+    padding:50px 0;
+}
+
+.timeline::before{
+    display:none;
+}
+
+.timeline-item::before{
+    display:none;
+}
+
+.timeline-item{
+    margin-bottom:30px;
+}
+
+.content-box,
+.photo-box{
+    min-height:auto;
+}
+
+.photo-box{
+    height:220px;
+    margin-bottom:15px;
+}
+
+.banner h1{
+    font-size:34px;
+}
+
+.banner p{
+    font-size:16px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<!-- 頁首品牌標題區 -->
+<section class="banner">
+    <div class="container">
+        <h1>ELITE FITNESS CLUB</h1>
+        <p>
+            以高端健身空間、專業訓練系統與會員經營策略，
+            建立企業級健身品牌標準，讓每一次到館體驗都成為價值升級。
+        </p>
+    </div>
+</section>
+
+<!-- 時間軸 -->
+<section class="timeline">
+<div class="container">
+
+    <!-- 私人教練服務 -->
+    <div class="row timeline-item align-items-center">
+        <div class="col-md-6">
+            <div class="content-box">
+                <h3>私人教練服務</h3>
+                <p>
+                    導入專屬體能評估與目標管理流程，依會員需求配置專業教練團隊，
+                    提升續約率與訓練成果，打造高信任度的一對一服務模式。
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="photo-box" style="background-image:url(images/fitness01.jpg);"></div>
+        </div>
+    </div>
+
+    <!-- 團體課程升級 -->
+    <div class="row timeline-item flex-row-reverse align-items-center">
+        <div class="col-md-6">
+            <div class="content-box">
+                <h3>團體課程升級</h3>
+                <p>
+                    重新規劃熱門課程時段與師資配置，結合燃脂、雕塑、功能訓練等主題，
+                    提升課程滿班率，同時強化會員社群黏著度。
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="photo-box" style="background-image:url(images/fitness02.jpg);"></div>
+        </div>
+    </div>
+
+    <!-- 會員管理系統 -->
+    <div class="row timeline-item align-items-center">
+        <div class="col-md-6">
+            <div class="content-box">
+                <h3>會員管理系統</h3>
+                <p>
+                    整合預約、續約、到館紀錄與消費分析，讓營運決策更即時，
+                    並透過精準分眾服務提升會員滿意度與長期留存率。
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="photo-box" style="background-image:url(images/fitness03.jpg);"></div>
+        </div>
+    </div>
+
+    <!-- 企業健康合作 -->
+    <div class="row timeline-item flex-row-reverse align-items-center">
+        <div class="col-md-6">
+            <div class="content-box">
+                <h3>企業健康合作</h3>
+                <p>
+                    為企業客戶提供員工健康方案、專屬課程與年度活動規劃，
+                    建立品牌合作關係，同時拓展穩定 B2B 會員來源。
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="photo-box" style="background-image:url(images/fitness04.jpg);"></div>
+        </div>
+    </div>
+
+</div>
+</section>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML and CSS 複習圓形框</title>
+    <link rel="stylesheet" href="css/mycss-ai.css">
+    <style>
+        .box01{
+            width: 500px;
+            height: 500px;
+            /* background-color:var(--cream-500); */
+            background: linear-gradient(45deg,rgb(63,204,7), rgb(153,3,3));
+            margin: 150px;
+            padding: 60px;
+            box-sizing: border-box;
+            font-size: 36px;
+            font-weight: 900;
+            color: var(--text-primary);
+            border-radius: 250px;
+            letter-spacing: 6px;
+            line-height: 1.6;
+           box-shadow: var(--shadow-soft);
+            transition: 
+                transform 1s,
+                box-shadow 1s,
+                background-color 1s,
+                color 1s,
+                letter-spacing 1s;
+        }
+        .box01:hover{
+            background: linear-gradient(180deg, rgb(27,92,1), rgb(75,2,2));
+            /* box-shadow: var(--shadow-strong); */
+            transform: translateX(10px) translateY(-10px) scale(1.02) rotate(2deg);
+            background-color: var(--gold-700);
+            color: var(--text-light);
+        }
+    </style>
+</head>
+<body>
+    <div class="box01">
+      <p>檔案證據招商民間周圍圖書樹林配套堅決手上形式，只見矛盾保健花園男生開關部門，</p>  
+    </div>
+</body>
+</html>

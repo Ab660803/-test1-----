@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+    <head>    
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>chapter_17_vue是什麼?</title>
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>    
+<body>
+    <div class="container py-5" id="app">
+        <div class="row">
+            <div class="col-12">  
+                <div class="form-check">
+                    <input type="checkbox" class="form-check-input"
+                    v-model="chk01">
+                    <label for="" class="form-check-label">點餐</label>
+                </div>
+                < v-if="chk01">
+                    <div class="form-check">
+                        <input type="checkbox" class="form-check-input"
+                        value="餐點01" v-model="chkArray">
+                        <label for="" class="form-check-label">點餐01</label>
+                    </div>
+                       <div class="form-check">
+                        <input type="checkbox" class="form-check-input"
+                        value="餐點02" v-model="chkArray">
+                        <label for="" class="form-check-label">點餐02</label>
+                    </div>
+                    <div class="form-check">
+                        <input type="checkbox" class="form-check-input"
+                        value="餐點03" v-model="chkArray">
+                        <label for="" class="form-check-label">點餐03</label>
+                    </div>               
+                    <div class="form-check">
+                        <input type="radio" class="form-check-input" value="現金" v-model="radioPay">                        
+                        <label for="" class="form-check-label">現金</label>
+                    </div>
+                    <div class="form-check">
+                        <input type="radio" class="form-check-input" value="刷卡" v-model="radioPay">                        
+                        <label for="" class="form-check-label">刷卡</label>
+                    </div>
+                    <div class="form-check">
+                        <input type="radio" class="form-check-input" value="付款方式" v-model="radioPay">                        
+                        <label for="" class="form-check-label">付款方式</label>
+                    </div>                                         
+            </div>
+        </div>
+    </div>    
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/vue.global.js"></script>
+        <script>
+        Vue.createApp({
+            data(){
+                return {
+                    message01: "hello world 123456789",
+                    message02: "22222",
+                    pname: "美式咖啡",
+                    pnum: 10,
+                    imgsrc01: "images/taiwan01.avif",
+                    imgsrc02: "images/taiwan02.avif",
+                    imgsrc03: "images/taiwan03.avif",
+                    count: 0.,
+                    classname: "img-fluid",
+                    isRotate01: false,
+                    isRotate02: false,
+                    isRotate03: false,
+                    reText:"輸入字串",
+                    reNewText:"",
+                    list: [
+                          {
+                            product: "草莓",
+                            price: 100
+                          },
+                          {
+                            product: "蘋果",
+                            price: 200
+                          },
+                          {
+                            product: "櫻桃",
+                            price: 300
+                          }
+                        ]
+                    }
+                },      
+            methods: {
+                reverseText() {
+                    this.reNewText = this.reText.split('').reverse().join('')
+                    }     
+                }                
+            }).mount("#app");
+        </script>
+    </body>    
+</html>

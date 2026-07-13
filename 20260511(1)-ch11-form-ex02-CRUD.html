@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ch11 練習02-CRUD (建立、讀取、更新、刪除)</title>
+    <!-- 依20260316 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/mycss-ai.css">
+    <style>
+        @media screen and (max-width: 768px) {
+            .table-rwd thead {
+                display: none;
+            }
+
+            .table-rwd tbody tr {
+                display: block;
+                border: 2px solid var(--raspberry-300);
+                margin-top: 15px;
+                border-radius: 8px;
+                box-shadow: 2px 2px 4px 2px var(--neutral-700);
+            }
+
+            /* overflow: hidden; 避免跑版 */
+            .table-rwd tbody tr td {
+                display: block;
+                overflow: hidden;
+            }
+
+            /* 偽元素 */
+            .table-rwd tbody tr td::before {
+                content: attr(data-th) " : ";
+                font-size: 20px;
+                font-weight: 900;
+                color: var(--raspberry-900);
+                display: block;
+                float: left;
+                width: 25%;
+                text-align: right;
+                padding-right: 10px;
+            }
+
+            .table-rwd tbody tr td span {
+                display: block;
+                float: left;
+                width: 75%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-10 pt-5">
+                <div class="display-5 text-bg-success text-center fw-bold my-3 rounded-2 py-3">產品列表</div>
+                <table class="table shadow-lg table-rwd">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>產品編號</th>
+                            <th>產品名稱</th>
+                            <th>產品數量</th>
+                            <th>擺放地點</th>
+                            <th>產品尺寸</th>
+                            <th>產品配料</th>
+                            <th>產品甜度</th>
+                            <th>#</th>
+                        </tr>
+                    </thead>
+                    <tbody id="plist">
+                        <tr>
+                            <td data-th="產品編號">xx</td>
+                            <td data-th="產品名稱">xx</td>
+                            <td data-th="產品數量">xx</td>
+                            <td data-th="擺放地點">xx</td>
+                            <td data-th="產品尺寸">xx</td>
+                            <td data-th="產品配料">xx</td>
+                            <td data-th="產品甜度">xx</td>
+                            <td>
+                                <button class="btn btn-warning">更新</button>
+                                <button class="btn btn-danger">刪除</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/jquery-4.0.0.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://unpkg.com/axios@1.13.2/dist/axios.min.js"></script>
+    <script>
+        //取得產品列表
+        axios.get('http://localhost:3000/products')
+            .then(function (response) {
+                console.log(response);
+
+                // $("#plist").empty();
+                response.data.forEach(function(item){
+                    // console.log(item.pname);
+                    // console.log(item.pnum);
+
+                    const strHTML = `<tr>
+                            <td data-th="產品編號">${item.id}</td>
+                            <td data-th="產品名稱">${item.pname}</td>
+                            <td data-th="產品數量">${item.pnum}</td>
+                            <td data-th="擺放地點">${item.place}</td>
+                            <td data-th="產品尺寸">${item.chk01}</td>
+                            <td data-th="產品配料">${item.chk02}</td>
+                            <td data-th="產品甜度">${item.radio01}</td>
+                            <td>
+                                <button class="btn btn-warning">更新</button>
+                                <button class="btn btn-danger">刪除</button>
+                            </td>
+                        </tr>`;
+                    $("#plist").append(strHTML);
+                });
+            })
+            .catch(function (error) {
+                console.log(error);
+            })
+            .finally(function () {
+                // always executed
+            });
+    </script>
+</body>
+</html>

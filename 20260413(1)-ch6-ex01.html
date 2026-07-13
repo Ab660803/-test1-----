@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ch6-切版練習</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/mycss-ai.css">
+    <style>
+        body{
+            background-color: var(--cream-200);
+        }
+        box01{
+            background-image: url(images/party0001.jpg);
+            height: 220px;
+            background-position: center center;
+            background-repeat: no-repeat;            
+            background-size: cover;
+            margin-top: 15px;
+        }
+
+        box02{
+            height: 150px;
+            margin-top: 15px;
+            text-align: center;
+            line-height: 150px;
+            font-size: 28px;
+            color: beige;
+            font-weight: 900;
+            border-radius: 10px;
+            box-shadow: 2px 2px 2px 2px var(--plum-600);
+            background-color: var(--mint-300);       
+        }
+
+        @media screen and (min-width: 992px) {
+            .box02 {
+                border-radius: 50%;
+                height: 200px;
+                line-height: 200px;
+                font-size: 32px;
+                background-color: var(--plum-400);
+            }
+        
+            .box03{
+                height: 300px;
+                background-image: url(images/party0001.jpg);
+                background-position: center center;
+                background-repeat: no-repeat;            
+                background-size: cover;
+            }
+            
+            .box03 .photo{
+                height:220px;
+            }
+            .box03 .photo img{
+                height: 100%;
+                width: 100%;
+                object-fit: cover;
+                display: block;
+           
+            }
+
+            .box03 .h2{
+                margin-top: 10px;
+                text-align: center;
+            }
+            .box03 p{
+                font-size: 20px;
+            }
+        }
+
+        @media screen and (min-width: 1220px) {
+            .box02 {
+                border-radius: 50%;
+                height: 240px;
+                line-height: 240px;
+                font-size: 36px;
+                background-color: var(--plum-400);                
+            }
+        }   
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-12 d-none d-sm-block">
+                <div class="box01"></div>
+            </div>
+        </div>
+    </div clss="row">
+    <div class="col-sm-6 col-md-3">
+        <div class="box02">選單01</div>
+    </div>
+    <div class="col-sm-6 col-md-3">
+        <div class="box02">選單02</div>
+    </div>
+    <div class="col-sm-6 col-md-3">
+        <div class="box02">選單03</div>
+    </div>
+    <div class="col-sm-6 col-md-3">
+        <div class="box02">選單04</div>
+    </div>
+    <div ciass="row">
+         <div class="col-md-6 col-lg-4">
+              <div class="box03">
+                <div class="photo">
+                  <img src="images/party001.jpg" alt="">
+                </div>
+                <h2 class="h2">標題001</h2>
+                <p>這是內容描述。</p>
+              </div>
+              <div ciass="row">
+         <div class="col-md-6 col-lg-4">
+              <div class="box03">
+                <div class="photo">
+                  <img src="images/party002.jpg" alt="">
+                </div>
+                <h2 class="h2">標題002</h2>
+                <p>這是內容描述。</p>
+              </div>
+              <div ciass="row">
+         <div class="col-md-6 col-lg-4">
+              <div class="box03">
+                <div class="photo">
+                  <img src="images/party003.jpg" alt="">
+                </div>
+                <h2 class="h2">標題003</h2>
+                <p>這是內容描述。</p>
+              </div>
+              <div ciass="row">
+         <div class="col-md-6 col-lg-4">
+              <div class="box03">
+                <div class="photo">
+                  <img src="images/party004.jpg" alt="">
+                </div>
+                <h2 class="h2">標題004</h2>
+                <p>這是內容描述。</p>
+              </div>
+         <div ciass="row">
+         <div class="col-md-6 col-lg-4">
+              <div class="box03">
+                <div class="photo">
+                  <img src="images/party005.jpg" alt="">
+                </div>
+                <h2 class="h2">標題005</h2>
+                <p>這是內容描述。</p>
+              </div>
+              <div ciass="row">
+         <div class="col-md-6 col-lg-4">
+              <div class="box03">
+                <div class="photo">
+                  <img src="images/party006.jpg" alt="">
+                </div>
+                <h2 class="h2">標題006</h2>
+                <p>這是內容描述。</p>
+              </div>
+        </div>
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

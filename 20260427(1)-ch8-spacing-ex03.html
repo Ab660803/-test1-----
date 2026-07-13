@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CH8-Spacing</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/mycss-ai.css">
+    <style>
+    .box{
+        height: 220px;          
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        .timeline-section-pointer{
+            position: relative;
+        }
+        .timeline-section-pointer::before{
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 30px;
+            height: 30px;
+            background-color: hsla(0, 0%, 100%);
+            border-radius: 50%;
+            border:solid 8px #ee0606;
+        }
+        
+        .timeline-section-pointer:hover::before{
+            width: 30px;
+            height: 30px;
+        }
+
+        @media screen and (max-width: 768px) {
+            .timeline-section::before,   
+            timeline-section-pointer::before{
+                display: none;               
+            }
+
+            .timeline-section::before{
+                left: -2%;            
+        }
+
+            .timeline-section-pointer::before{
+                left: 5px;
+                width: 5px;
+                height: 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <script src="js/bootstrap.min.js"></script>
+    <div class="container"></div>
+</body>
+</html>

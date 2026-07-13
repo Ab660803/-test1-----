@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zn-TW">
+
+<head>          
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XXX個人履歷首頁</title>
+    <link rel="stylesheet" href="css/mycss-ai.css">
+    <style>
+        .section01 {
+            background-color: var(--cream-300);
+            height: 80vh;
+            position: relative;
+        }
+
+        .box01 {
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            background-color: var(--raspberry-400);
+        }
+
+        .box02 {
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            background-color: var(--raspberry-400);
+            right: 0;
+            top: 0;
+        }
+
+        .box03 {
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            background-color: var(--raspberry-400);
+            left: 0;
+            bottom: 0;
+        }
+
+        .box04 {
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            background-color: var(--raspberry-400);
+            right: 0;
+            bottom: 0;
+        }
+
+        .userimg {
+            position: absolute;
+            top: 50px;
+            bottom: 50px;
+            left: 50px;
+            right: 50px;
+            background-color: var(--gold-400);
+            /* 背景圖相關 */
+            background-image: url(images/taiwan01.avif);
+            background-position: center center;
+            background-size: cover;
+            border-radius: 10px;
+            box-shadow: 4px 4px 8px 4px var(--neutral-700);
+            
+            transition: transform 1s;
+        }
+
+        .usertext {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translateX(-50%) translateY(-50%);
+            /* left: 10%;
+            top: 20%; */
+            background-color: var(--text-bg01);
+            color: var(--text-white01);
+            padding: 15px;
+        }
+
+        .usertext h1 {
+            text-align: center;
+            font-size: 60px;
+        }
+
+        .usertext h2 {
+            margin: 0;
+            color: var(--cream-500);
+            font-size: 48px;
+        }
+
+        .usertext p {
+            font-weight: 900;
+            font-size: 24px;
+        }
+    
+        .userimg:hover {
+            transform: scale(1.03);
+        }
+    </style>    
+</head>
+
+<body>
+    <div class="section01">
+        <div class="box01"></div>
+        <div class="box02"></div>
+        <div class="box03"></div>
+        <div class="box04"></div>
+        <div class="userimg"></div>
+        <div class="usertext">
+            <h1>XXX</h1>
+            <hr>
+            <h2>Front-End Developer</h2>
+            <p>
+                具備前端實務開發經驗，能獨立完成 RWD 網站建置與 ARI串接。
+                熟悉 HTML5、CSS3、JavaScript ，並能運用 Bootstrap 與 Jquery 提升開發效率。重視程式結構與效能優化，追求穩定、清晰且可維護的程式碼品質。
+                在工作中展現出高度的責任感和專業精神，無論是面對技術挑戰還是團隊合作，都能保持積極主動的態度。
+            </p>
+        </div>
+    </div>
+</body>
+
+</html>

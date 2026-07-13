@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>麥當勞訂單管理</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        /* ====== 全站 ====== */
+
+        body {
+            background: #fff8f0;
+            font-family: "Microsoft JhengHei", sans-serif;
+        }
+
+        /* ====== 卡片 ====== */
+
+        .order-card {
+            border: none;
+            border-radius: 20px;
+            overflow: hidden;
+            transition: .3s;
+        }
+
+        .order-card:hover {
+            transform: translateY(-6px);
+        }
+
+        /* ====== Header ====== */
+
+        .order-header {
+            background: linear-gradient(135deg,
+                    #da291c,
+                    #b71c1c);
+            color: white;
+            border: none;
+            padding: 18px 22px;
+        }
+
+        /* ====== 狀態 ====== */
+
+        .status-badge {
+            background: #ffc72c;
+            color: #4a2d00;
+            padding: 8px 14px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        /* ====== 顧客資訊 ====== */
+
+        .customer-name {
+            font-size: 24px;
+            font-weight: bold;
+            color: #222;
+        }
+
+        .customer-count {
+            color: #777;
+        }
+
+        /* ====== 明細 ====== */
+
+        .order-detail {
+            border-top: 2px dashed #ddd;
+            padding-top: 16px;
+        }
+
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            color: #666;
+        }
+
+        .detail-row .value {
+            color: #222;
+            font-weight: 600;
+        }
+
+        /* ====== Footer ====== */
+
+        .order-footer {
+            background: #fffdf8;
+            border-top: 1px solid #eee;
+        }
+
+        /* ====== 金額 ====== */
+
+        .total-price {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: bold;
+        }
+
+        .price {
+            font-size: 32px;
+            color: #da291c;
+            font-weight: 800;
+        }
+
+        /* ====== 按鈕 ====== */
+
+        .btn-detail {
+            background: white;
+            border: 2px solid #ffc72c;
+            color: #a06a00;
+            font-weight: 600;
+        }
+
+        .btn-detail:hover {
+            background: #ffc72c;
+            color: white;
+        }
+
+        /* 修改 */
+
+        .btn-edit {
+            background: #da291c;
+            color: white;
+            border: none;
+            font-weight: 600;
+        }
+
+        .btn-edit:hover {
+            background: #b71c1c;
+            color: white;
+        }
+
+        /* 刪除 */
+
+        .btn-delete {
+            background: white;
+            border: 2px solid #da291c;
+            color: #da291c;
+            font-weight: 600;
+        }
+
+        .btn-delete:hover {
+            background: #da291c;
+            color: white;
+        }
+
+        /* ====== RWD ====== */
+
+        @media (max-width: 768px) {
+
+            .customer-name {
+                font-size: 20px;
+            }
+
+            .price {
+                font-size: 28px;
+            }
+
+            .btn {
+                font-size: 14px;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container py-5">
+        <div class="row g-4">
+
+            <div class="col-12 col-md-6 col-xl-4">
+
+                <div class="card order-card shadow">
+
+                    <div class="card-header order-header d-flex justify-content-between align-items-center">
+
+                        <div class="fs-5 fw-bold">
+                            🍔 訂單編號 #XXX
+                        </div>
+
+                        <span class="status-badge">
+                            待處理
+                        </span>
+
+                    </div>
+
+                    <div class="card-body">
+
+                        <div class="customer-info mb-3">
+                            <div class="customer-name">
+                                王小名
+                            </div>
+
+                            <div class="customer-count">
+                                👥 用餐人數：10人
+                            </div>
+                        </div>
+
+                        <div class="order-detail">
+
+                            <div class="detail-row">
+                                <span>取餐方式</span>
+                                <span class="value">櫃台取餐</span>
+                            </div>
+
+                            <div class="detail-row">
+                                <span>付款方式</span>
+                                <span class="value">現金</span>
+                            </div>
+
+                            <div class="detail-row">
+                                <span>點餐數量</span>
+                                <span class="value">3項</span>
+                            </div>
+
+                            <div class="detail-row">
+                                <span>備註</span>
+                                <span class="value">不用餐具</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="card-footer order-footer">
+
+                        <div class="total-price">
+
+                            <span>總金額</span>
+
+                            <span class="price">
+                                NT$ 1000
+                            </span>
+
+                        </div>
+
+                        <div class="d-flex gap-2 mt-3">
+
+                            <button class="btn btn-detail flex-fill">
+                                查看明細
+                            </button>
+
+                            <button class="btn btn-edit flex-fill">
+                                修改訂單
+                            </button>
+
+                            <button class="btn btn-delete flex-fill">
+                                刪除訂單
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

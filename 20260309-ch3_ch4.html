@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zn-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ch3. Bootstrap 文字相關 and 4. 圖片相關</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/mycss-ai.css">
+    <style>
+        body {
+            background-color: var(--neutral-100); 
+            padding-top: 30px;
+            padding-bottom: 30px;
+        }
+        h1 {
+            margin-top: 15px;
+        }
+        .box01 {
+            border: 1px solid var(--raspberry-500);
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 2px 2px 4px 2px var(--plum-700);
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>ch3. Bootstrap文字相關 and 4. 圖片相關</h1>
+
+        <h1>1.字型大小 h1 ~ h5</h1>
+        <div class="box01">
+            <h1>提出了門口，龍岡再說，貫徹才。</h1>
+            <h2>提出了門口，龍岡再說，貫徹才。</h2>
+            <h3>提出了門口，龍岡再說，貫徹才。</h3>
+            <h4>提出了門口，龍岡再說，貫徹才。</h4>
+            <h5>提出了門口，龍岡再說，貫徹才。</h5>
+        </div>
+
+        <h1> class="h1" ~ class="h5"</h1>
+        <div class="box01">
+            <h1 class="h1">提出了門口，龍岡再說，貫徹才。</h1>
+            <h2 class="h2">提出了門口，龍岡再說，貫徹才。</h2>
+            <h3 class="h3">提出了門口，龍岡再說，貫徹才。</h3>
+            <h4 class="h4">提出了門口，龍岡再說，貫徹才。</h4>
+            <h5 class="h5">提出了門口，龍岡再說，貫徹才。</h5>
+        </div>
+
+        <h1>2. display-1 ~ display-6</h1>
+        <div class="box01">
+            <h1 class="display-1">這是一個大標題</h1>
+            <h2 class="display-2">這是一個大標題</h2>
+            <h3 class="display-3">這是一個大標題</h3>
+            <h4 class="display-4">這是一個大標題</h4>
+            <h5 class="display-5">這是一個大標題</h5>
+            <h6 class="display-6">這是一個大標題</h6>
+        </div>
+
+        <h1>3. 文本元素</h1>
+        <div class="box01">
+        </div>
+
+        <h1>4. text-start, text-center, text-end</h1>
+        <div class="box01">
+            <p class="text-start">這是一段左對齊的文字。</p>
+            <p class="text-center">這是一段居中對齊的文字。</p>
+            <p class="text-end">這是一段右對齊的文字。</p>
+        </div>
+
+        <h1>5. list-unstyled</h1>
+        <div class="box01">
+            <ul class="list-unstyled">
+                <li>選單項目001</li>
+                <li>選單項目002
+                    <ul>
+                        <li>選單項目001-1</li>
+                        <li>選單項目002-2</li>
+                        <li>選單項目003-3</li>
+                    </ul>
+                </li>
+                <li>選單項目003</li>
+                <li>選單項目004</li>
+                <li>選單項目005</li>
+            </ul>
+        </div>
+            <h1>6. list-inline</h1>
+            <div class="box01">
+                <ul class="list-inline">
+                    <li class="list-inline-item">選單01</li>
+                    <li class="list-inline-item">選單02</li>
+                    <li class="list-inline-item">選單03</li>
+                    <li class="list-inline-item">選單04</li>
+                </ul>
+            </div>
+
+            <h1>7. text-truncate</h1>
+            <div class="box01">
+                <p class="text-truncate"style="max-width: 200px;">
+                    這是一段很長的文字，會被截斷顯示在一行內。
+                </p>
+            </div>
+            
+            <h1>8. float-start, float-end</h1>
+            <div class="box01">
+                <img src="images/taiwan01.avif" width="300px" alt="" class="float-start"><p>這是一段文字，圖片會浮動在文字的左側。</p>
+                <p>靜靜睡覺提醒本科頻道出現在成果差距中壢確保明顯練習理解東京，從事時尚學者基礎傳來小姐體會遇到不可講話，釣魚性感，民眾我現在甚至線路以前一體開關無聊官員種子裝備想法多年音樂，主人首頁起來支持，父母一股為主召開，平台難道檢測前來信心釣魚利用下載地址一切外國廣。</p>  
+            </div>
+            <div class="box01">
+                <img src="images/taiwan01.avif" width="300px" alt="" class="float-end"><p>這是一段文字，圖片會浮動在文字的右側。</p>
+                <p>靜靜睡覺提醒本科頻道出現在成果差距中壢確保明顯練習理解東京，從事時尚學者基礎傳來小姐體會遇到不可講話，釣魚性感，民眾我現在甚至線路以前一體開關無聊官員種子裝備想法多年音樂，主人首頁起來支持，父母一股為主召開，平台難道檢測前來信心釣魚利用下載地址一切外國廣。</p>
+            </div>
+            <h1>9. img-fluid</h1>
+            <div class="box01">
+                <p>如果是小圖片，直接在HTML標籤中設定寬度，圖片就會強制依照設定的寬度顯示。<p>
+                <img src="images/taiwan01.avif" width="120%" alt="">
+                <hr>
+                <p>hr,是把2張圖片在同一框架下隔開</p>
+                <img src="images/taiwan01.avif" class="img-fluid" alt="">
+                <p>Bootstrap提供,它會自動調整圖片大小以適應容器。設定原理:max-width: 100% + height: auto;</p>
+            </div>
+
+            <h1>10. img-thumbnail</h1>  
+                <p>Bootstrap類別,通常給圖片圓角邊框,使其看起來更美觀</p>
+            <div class="box">
+                <img src="images/taiwan01.avif" class="img-fluid img-thumbnail" alt="">
+            </div>
+            <h1>11. d-block mx-auto</h1>
+            <p>圖片置中</p>
+            <div class="box01">
+                <img src="images/gym01.avif" width="200px" alt="" class="d-block mx-auto">
+            </div>
+        </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

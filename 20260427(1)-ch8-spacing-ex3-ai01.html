@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>高端健身房品牌官網</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <style>
+    body {
+      background-color: #111;
+      color: #fff;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+    }
+    .brand-header {
+      text-align: center;
+      padding: 60px 20px;
+      background-color: #000;
+    }
+    .brand-header h1 {
+      color: #d4af37;
+      font-size: 2.5rem;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+    .timeline {
+      position: relative;
+      padding: 50px 0;
+    }
+    .timeline::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 2px;
+      background-color: #d4af37;
+    }
+    .timeline-item {
+      position: relative;
+      margin-bottom: 80px;
+    }
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 20px;
+      height: 20px;
+      background-color: #d4af37;
+      border-radius: 50%;
+      z-index: 1;
+    }
+    .timeline-content {
+      padding: 30px;
+      background-color: rgba(255,255,255,0.05);
+      border: 1px solid #d4af37;
+      transition: background-color 0.3s ease;
+    }
+    .timeline-content:hover {
+      background-color: rgba(212,175,55,0.2);
+    }
+    .timeline-image {
+      height: 250px;
+      background-size: cover;
+      background-position: center;
+      border-radius: 6px;
+      border: 2px solid #d4af37;
+    }
+    .timeline h3 {
+      color: #d4af37;
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+    }
+    @media (max-width: 767px) {
+      .timeline::before,
+      .timeline-item::before {
+        display: none;
+      }
+      .timeline-item {
+        margin-bottom: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 頁首品牌標題區 -->
+  <header class="brand-header">
+    <h1>Elite Fitness Club</h1>
+  </header>
+
+  <!-- 時間軸區塊 -->
+  <section class="timeline container">
+
+    <!-- 私人教練服務 -->
+    <div class="row timeline-item">
+      <div class="col-md-6">
+        <div class="timeline-image" style="background-image:url('images/fitness01.jpg');"></div>
+      </div>
+      <div class="col-md-6">
+        <div class="timeline-content">
+          <h3>私人教練服務</h3>
+          <p>專屬一對一訓練，精準規劃課程，確保會員在安全與效率中達成目標。品牌強調專業與成果，打造高端健身體驗。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 團體課程升級 -->
+    <div class="row flex-row-reverse timeline-item">
+      <div class="col-md-6">
+        <div class="timeline-image" style="background-image:url('images/fitness02.jpg');"></div>
+      </div>
+      <div class="col-md-6">
+        <div class="timeline-content">
+          <h3>團體課程升級</h3>
+          <p>結合國際最新健身趨勢，提供多元團體課程。透過專業師資與創新設計，提升會員互動與品牌價值感。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 會員管理系統 -->
+    <div class="row timeline-item">
+      <div class="col-md-6">
+        <div class="timeline-image" style="background-image:url('images/fitness03.jpg');"></div>
+      </div>
+      <div class="col-md-6">
+        <div class="timeline-content">
+          <h3>會員管理系統</h3>
+          <p>智慧化會員平台，整合課程預約、成效追蹤與專屬建議。提升營運效率，強化品牌專業度與會員忠誠度。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 企業健康合作 -->
+    <div class="row flex-row-reverse timeline-item">
+      <div class="col-md-6">
+        <div class="timeline-image" style="background-image:url('images/fitness04.jpg');"></div>
+      </div>
+      <div class="col-md-6">
+        <div class="timeline-content">
+          <h3>企業健康合作</h3>
+          <p>與企業建立長期合作，提供員工健康計畫與專屬健身方案。強化品牌影響力，打造高端商業夥伴關係。</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
